@@ -1,5 +1,7 @@
 # Qabas Alkaissi
 
+Also known as Qabas Ahmad (formerly) and Qabas Ahmad Alkaissi. Also written: Qabas Al-Kaissi, Al Kaissi, Alkaisi, Alqaisi, Al-Qaisi, Al-Qaysi, Kaissi; Arabic: قبس القيسي.
+
 > Computer engineer from Amman, Jordan. B.Sc. in Computer Engineering from Princess Sumaya University for Technology (PSUT), 2021–2026, ranked first in the department and the School of Engineering (GPA 95.1/100). Research on adversarial robustness for computer vision, hardware security with physical unclonable functions (PUFs), and graph algorithms. Open to research collaborations and graduate study.
 
 Contact: qabaskaissi@gmail.com · [LinkedIn](https://www.linkedin.com/in/qabas-alkaissi) · [GitHub](https://github.com/QabasAK) · [Google Scholar](https://scholar.google.com/citations?user=SdNXE7MAAAAJ) · [ORCID](https://orcid.org/0009-0009-9129-5249)
